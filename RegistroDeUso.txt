@@ -1,0 +1,131 @@
+(langchain) ╭─poison@zorax ~/Documents/IFF/9 Periodo - 2025.1/IA/Aigente-turistico 
+╰─$ python3 main.py                                                                     
+/home/poison/anaconda3/envs/langchain/lib/python3.13/site-packages/langchain_pinecone/__init__.py:3: LangChainDeprecationWarning: As of langchain-core 0.3.0, LangChain uses pydantic v2 internally. The langchain_core.pydantic_v1 module was a compatibility shim for pydantic v1, and should no longer be used. Please update the code to import from Pydantic directly.
+
+For example, replace imports like: `from langchain_core.pydantic_v1 import BaseModel`
+with: `from pydantic import BaseModel`
+or the v1 compatibility namespace if you are working in a code base that has not been fully upgraded to pydantic 2 yet. 	from pydantic.v1 import BaseModel
+
+  from langchain_pinecone.vectorstores import Pinecone, PineconeVectorStore
+/home/poison/anaconda3/envs/langchain/lib/python3.13/site-packages/torch/cuda/__init__.py:182: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  return torch._C._cuda_getDeviceCount() > 0
+Olá! Eu sou o AIgente turistico, seu Guia de Viagem Inteligente. Como posso te ajudar hoje?
+(Digite 'sair' para encerrar)
+
+Sua pergunta: Olá. Crie um roteiro cultural de 2 dias em Paris
+>> Roteando para: Itinerary Chain
+Gerando resposta...
+
+--- Resposta ---
+
+Olá! Estou aqui para ajudá-lo a criar um roteiro cultural de 2 dias em Paris, a Cidade Luz. Aqui está um itinerário detalhado para você aproveitar ao máximo sua viagem:
+
+### Dia 1: Explorando a História e a Arte de Paris
+
+**Manhã:**
+- **9:00 - 10:00:** Inicie seu dia com um café da manhã no **Le Potager de Charlotte**, um restaurante vegano gourmet conhecido por seus pratos criativos e ingredientes frescos. É uma excelente opção para começar o dia com uma refeição saudável e deliciosa.
+- **10:00 - 12:00:** Dirija-se ao **Museu do Louvre**. Com um horário de funcionamento de 09:00 - 18:00 (fechado às terças), é essencial planejar sua visita com antecedência. O Louvre é um dos maiores e mais famosos museus do mundo, abrigando obras-primas como a Mona Lisa e a Vênus de Milo. O preço do ingresso é de €22.
+
+**Almoço:**
+- **12:00 - 13:30:** Almoce no **L'As du Fallafel**, famoso por ter um dos melhores falafels da cidade, localizado no bairro de Marais. Prepare-se para possíveis filas, mas o serviço é rápido, e a comida é incrível.
+
+**Tarde:**
+- **14:00 - 16:00:** Após o almoço, explore o bairro de Marais, conhecido por suas ruas charmosas, lojas de design, e galerias de arte. É um ótimo lugar para absorver a atmosfera parisiense e fazer algumas compras.
+- **16:00 - 18:00:** Visite a **Torre Eiffel**, o ícone de Paris. Com um acesso ao topo por elevador que custa em torno de €29.40, você poderá desfrutar de vistas panorâmicas da cidade a partir de seus três níveis. O horário de funcionamento é de 09:30 - 22:45.
+
+**Jantar:**
+- **19:00 - 20:30:** Para o jantar, escolha um restaurante que ofereça uma experiência gastronômica única. Paris é conhecida por sua culinária refinada, então não hesite em experimentar pratos típicos franceses em um dos muitos restaurantes da cidade.
+
+### Dia 2: Descobrindo Mais da Cidade
+
+**Manhã:**
+- **9:00 - 10:30:** Inicie o dia com um café da manhã em um café charmoso parisiense. Paris é famosa por seus cafés, onde você pode desfrutar de um café e um croissant enquanto observa a vida da cidade.
+- **11:00 - 13:00:** Explore o **Museu d'Orsay**, que abriga uma impressionante coleção de arte impressionista e pós-impressionista, incluindo obras de Monet, Renoir, e Van Gogh. O museu está aberto das 09:30 - 18:00, e o preço do ingresso é de €12.
+
+**Almoço:**
+- **13:00 - 14:30:** Almoce em um bistrô clássico parisiense. Os bistrôs são conhecidos por servir pratos caseiros franceses em um ambiente acolhedor.
+
+**Tarde:**
+- **15:00 - 17:00:** Passeie pelo **Jardim das Tulherias**, um dos mais antigos e belos jardins de Paris, localizado entre o Louvre e a Place de la Concorde. É um local perfeito para relaxar e aproveitar a beleza da natureza no coração da cidade.
+- **17:00 - 19:00:** Termine seu dia com uma caminhada ao longo do **Rio Sena**. Você pode fazer uma viagem de barco para ver a cidade de uma perspectiva diferente ou simplesmente caminhar pelas margens do rio, desfrutando da vista e da atmosfera.
+
+**Dicas de Transporte:**
+- Use o **Metrô de Paris** para se locomover pela cidade. Com 16 linhas, é a forma mais eficiente de alcançar quase todos os pontos turísticos. Bilhetes podem ser comprados individualmente ou em passes como o Navigo.
+- Se você estiver chegando ao **Aeroporto Charles de Gaulle (CDG)**, a forma mais comum de ir para o centro de Paris é usando o trem RER B, que leva cerca de 35-40 minutos até a estação Châtelet-Les Halles.
+
+**Dicas de Segurança:**
+- Sempre esteja ciente de seus pertences, especialmente em áreas turísticas movimentadas.
+- À noite, prefira usar transportes por aplicativo ou táxis para maior segurança.
+
+Espero que este roteiro ajude a tornar sua viagem a Paris inesquecível! Desfrute de cada momento na Cidade Luz.
+
+------------------
+
+Sua pergunta: Quanto custa para visitar o Cristo Redentor?
+>> Roteando para: Local Info Chain
+Gerando resposta...
+
+--- Resposta ---
+
+O preço para visitar o Cristo Redentor varia dependendo da estação e do transporte (trem ou van), custando entre R$ 80 e R$ 110.
+
+------------------
+
+Sua pergunta: E se eu precisar de ajuda com transporte? Como vou do aeroporto CDG para o centro de Paris?
+>> Roteando para: Logistics Chain
+Gerando resposta...
+
+--- Resposta ---
+
+Se você precisar de ajuda com transporte de ou para o Aeroporto Charles de Gaulle (CDG) em Paris, a forma mais comum e eficiente é usar o trem RER B. O trem leva cerca de 35-40 minutos até a estação Châtelet-Les Halles, que está localizada no centro de Paris. Além do trem, também estão disponíveis opções de ônibus e táxis, mas o RER B é geralmente a escolha mais rápida e conveniente para chegar ao centro da cidade. Certifique-se de comprar seu bilhete antes de embarcar no trem. Essa é uma dica prática para começar sua viagem a Paris de forma segura e eficiente.
+
+------------------
+
+Sua pergunta: Como peço a conta em um restaurante em francês?
+>> Roteando para: Translation Chain
+Gerando resposta...
+
+--- Resposta ---
+
+Aqui estão 3 frases úteis para pedir a conta em um restaurante em francês:
+
+1. **"L'addition, s'il vous plaît."** (Pronuncia-se "la-dee-see-on see voo play") - Significa "A conta, por favor."
+2. **"Pouvez-vous m'apporter l'addition?"** (Pronuncia-se "poo-vay voo mah-poh-tray la-dee-see-on") - Significa "Você pode trazer a conta para mim?"
+3. **"Je voudrais la note, s'il vous plaît."** (Pronuncia-se "zhuh voo-dray lah noh, see voo play") - Significa "Eu gostaria da conta, por favor."
+
+Essas frases devem ajudar você a pedir a conta de forma educada e eficaz em um restaurante francês!
+
+------------------
+
+Sua pergunta: Obrigado pela ajuda!
+>> Roteando para: General Chain
+Gerando resposta...
+
+--- Resposta ---
+
+De nada! Fico feliz em ter podido ajudar. Se precisar de mais alguma coisa ou tiver outras dúvidas sobre viagens, não hesite em perguntar. Estou aqui para ajudar! Tenha uma ótima viagem!
+
+------------------
+
+Sua pergunta: Vou viajar para París no próximo mês e quero aproveitar ao maximo o passeio. Como posso fazer para me deslocar da torre eiffel até a catedral de notre dame?
+>> Roteando para: Logistics Chain
+Gerando resposta...
+
+--- Resposta ---
+
+Para se deslocar da Torre Eiffel até a Catedral de Notre Dame em Paris, você tem várias opções de transporte. Aqui estão algumas delas:
+
+1. **Metrô de Paris**: É a forma mais eficiente de se locomover pela cidade. Você pode pegar o metrô na estação Bir-Hakeim, que fica perto da Torre Eiffel, e ir até a estação Cité, que é a mais próxima da Catedral de Notre Dame. A viagem leva cerca de 10-15 minutos.
+
+2. **Ônibus**: Você também pode pegar o ônibus na área da Torre Eiffel e ir até a Catedral de Notre Dame. No entanto, o tráfego em Paris pode ser intenso, então essa opção pode levar mais tempo do que o metrô.
+
+3. **Táxi ou Uber**: Se preferir uma opção mais direta e confortável, você pode pegar um táxi ou usar um aplicativo de transporte como o Uber. Essa opção é mais cara do que o metrô ou ônibus, mas pode ser mais conveniente se você estiver com muitas malas ou preferir uma viagem mais privada.
+
+4. **Passeio a pé**: Se o tempo estiver bom e você estiver disposto a caminhar, a distância entre a Torre Eiffel e a Catedral de Notre Dame é de aproximadamente 4,5 km. O passeio pode levar cerca de 1 hora, dependendo do seu ritmo, e oferece a oportunidade de ver muitos pontos turísticos e ruas charmosas de Paris pelo caminho.
+
+Lembre-se de verificar os horários e preços dos transportes antes de sair, e também de ter um mapa ou um aplicativo de navegação para ajudar a encontrar o caminho mais fácil. Além disso, é sempre uma boa ideia verificar se há alguma obra ou evento que possa afetar o tráfego ou o funcionamento dos transportes públicos.
+
+------------------
+
+Sua pergunta: Sair
+Até a próxima viagem!
